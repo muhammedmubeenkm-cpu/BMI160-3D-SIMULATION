@@ -4,7 +4,7 @@ Serial myPort;
 
 void setup()
 {
-  size(800, 600, P3D);
+  size(799, 600, P3D);
 
   println(Serial.list());
 
